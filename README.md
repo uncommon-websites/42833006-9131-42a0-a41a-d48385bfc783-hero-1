@@ -1,0 +1,2 @@
+# 42833006-9131-42a0-a41a-d48385bfc783-hero-1
+Hero section variant 1 for 42833006-9131-42a0-a41a-d48385bfc783
